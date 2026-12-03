@@ -1,5 +1,5 @@
 # 📚 컴퓨터 네트워크 (Computer Network)
-## 📘 4장 네트워크 계층 61Pg ~ 끝까
+## 📘 4장 네트워크 계층 61Pg ~ 끝
 
 ### 라우팅 알고리즘(Routing Alogorithm)
 ```text
